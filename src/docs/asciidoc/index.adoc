@@ -1,0 +1,60 @@
+## Criar Tarefa
+
+Cria uma nova tarefa
+
+### Requisição
+
+#### cURL
+include::{snippets}/create-task/curl-request.adoc[]
+
+#### HTTPie
+include::{snippets}/create-task/httpie-request.adoc[]
+
+#### Requisição HTTP
+include::{snippets}/create-task/http-request.adoc[]
+
+#### Corpo da Requisição
+include::{snippets}/create-task/request-body.adoc[]
+
+#### Campos da Requisição
+include::{snippets}/create-task/request-fields.adoc[]
+
+### Resposta
+
+#### Resposta HTTP
+include::{snippets}/create-task/http-response.adoc[]
+
+#### Corpo da Resposta
+include::{snippets}/create-task/response-body.adoc[]
+
+#### Campos da Resposta
+include::{snippets}/create-task/response-fields.adoc[]
+
+## Buscar Tarefa por ID
+
+Retorna os detalhes de uma tarefa específica a partir do seu identificador
+
+### Requisição
+
+#### cURL
+include::{snippets}/get-task-by-id/curl-request.adoc[]
+
+#### HTTPie
+include::{snippets}/get-task-by-id/httpie-request.adoc[]
+
+#### Requisição HTTP
+include::{snippets}/get-task-by-id/http-request.adoc[]
+
+#### Parâmetros de Caminho (Path Parameters)
+include::{snippets}/get-task-by-id/path-parameters.adoc[]
+
+### Resposta
+
+#### Resposta HTTP
+include::{snippets}/get-task-by-id/http-response.adoc[]
+
+#### Corpo da Resposta
+include::{snippets}/get-task-by-id/response-body.adoc[]
+
+#### Campos da Resposta
+include::{snippets}/get-task-by-id/response-fields.adoc[]
